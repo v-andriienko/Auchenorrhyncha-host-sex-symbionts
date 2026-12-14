@@ -1,0 +1,213 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Partition file name: codon_partitions.nex
+Input file name: COI_16sp_v2_species.aln
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 466333
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 16 taxa with 3 partitions and 1533 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	511	184	150	323	323	cp1
+   2	DNA	16	511	87	53	425	425	cp2
+   3	DNA	16	511	461	414	28	28	cp3
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:cp1,TVM+F+I+G4:cp2,TIM2+F+I+G4:cp3
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -2889.488    5800.976 - 6.65e-310    5801.505 - 6.95e-310    5847.576 - 2.96e-323
+   2  TVM+F+I+G4        -1539.514    3099.029 - 6.65e-310    3099.469 - 6.95e-310    3141.392 - 2.96e-323
+   3  TIM2+F+I+G4       -6086.671   12191.343 - 6.65e-310   12191.702 - 6.95e-310   12229.470 - 2.96e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     0.0236  GTR{0.772446,1.69633,2.35416,0.0001,11.6517}+F{0.328041,0.14922,0.23493,0.287809}+I{0.572643}+G4{2.11788}
+   2  TVM+F+I+G4     0.0054  TVM{45.8787,69.6102,34.3812,90.8057}+F{0.183396,0.228606,0.156351,0.431647}+I{0.652716}+G4{0.640607}
+   3  TIM2+F+I+G4    2.9710  TIM2{0.333092,99.5225,44.5476}+F{0.43328,0.0770783,0.0543449,0.435297}+I{0.00517928}+G4{0.418305}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10514.2305 (s.e. 236.0989)
+Unconstrained log-likelihood (without tree): -6398.6689
+Number of free parameters (#branches + #model parameters): 58
+Akaike information criterion (AIC) score: 21144.4610
+Corrected Akaike information criterion (AICc) score: 21149.1041
+Bayesian information criterion (BIC) score: 21453.8899
+
+Mixture-based log-likelihood of the tree: -11141.1330
+Marginal Akaike information criterion (mAIC) score: 22398.2660
+
+Total tree length (sum of branch lengths): 83.9060
+Sum of internal branch lengths: 21.0336 (25.0681% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphrophora_alni' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--Aphrophora_alni
+|
+|  +--Aphrophora_pectoralis
++--| (97.2/99)
+|  +--Aphrophora_salicina
+|
+|                              +---------Athysanus_argentarius
+|                           +--| (12.8/53)
+|                           |  +---------Limotettix_striola
+|                      +----| (99.6/99)
+|                      |    |  +------Cicadula_quadrinotata
+|                      |    +--| (37.2/60)
+|                      |       |       +--Diplocolenus_abdominalis
+|                      |       +-------| (100/100)
+|                      |               +----Psammotettix_confinis
+|                   +--| (93.3/66)
+|                   |  +---------Megophthalmus_scanicus
+|               +---| (100/100)
+|               |   |     +-----------Cicadella_viridis
+|               |   |  +--| (77.4/82)
+|               |   |  |  |  +----------Forcipata_citrinella
+|               |   |  |  +--| (100/100)
+|               |   |  |     +-----Zyginidia_pullula
+|               |   +--| (0/36)
+|               |      +----------------Stictocephala_bisonia
+|      +--------| (100/100)
+|      |        +-----------------------------------------Stenocranus_minutus
++------| (99.9/100)
+       |  +---Neophilaenus_lineatus
+       +--| (90.1/95)
+          +---Philaenus_spumarius
+
+Tree in newick format:
+
+(Aphrophora_alni:0.5251286419,(Aphrophora_pectoralis:0.3467947642,Aphrophora_salicina:0.2913877387)97.2/99:0.7442029937,((((((Athysanus_argentarius:4.4052079597,Limotettix_striola:4.4495980876)12.8/53:0.4918049032,(Cicadula_quadrinotata:3.0303501250,(Diplocolenus_abdominalis:0.9323742139,Psammotettix_confinis:2.3209703138)100/100:3.5209688250)37.2/60:0.6145393069)99.6/99:2.2673198170,Megophthalmus_scanicus:4.5151534360)93.3/66:1.1799933780,((Cicadella_viridis:5.0991728909,(Forcipata_citrinella:4.9796341616,Zyginidia_pullula:2.6438119143)100/100:0.3688881705)77.4/82:1.6652989380,Stictocephala_bisonia:7.4341354568)0/36:0.0730736154)100/100:1.8987133890,Stenocranus_minutus:18.0004929382)100/100:4.1472403610,(Neophilaenus_lineatus:2.0090596186,Philaenus_spumarius:1.8890907705)90.1/95:0.9877495349)99.9/100:3.0738430340);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10528.450656
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Aphrophora_alni
+|
+|  +--Aphrophora_pectoralis
++--| (99)
+|  +--Aphrophora_salicina
+|
+|                                       +------------Athysanus_argentarius
+|                                    +--| (53)
+|                                    |  +------------Limotettix_striola
+|                              +-----| (99)
+|                              |     |  +--------Cicadula_quadrinotata
+|                              |     +--| (60)
+|                              |        |         +--Diplocolenus_abdominalis
+|                              |        +---------| (100)
+|                              |                  +------Psammotettix_confinis
+|                           +--| (66)
+|                           |  +-------------Megophthalmus_scanicus
+|                     +-----| (100)
+|                     |     |      +---------------Cicadella_viridis
+|                     |     |  +---| (82)
+|                     |     |  |   |  +--------------Forcipata_citrinella
+|                     |     |  |   +--| (100)
+|                     |     |  |      +-------Zyginidia_pullula
+|                     |     +--| (36)
+|                     |        +---------------------Stictocephala_bisonia
+|        +------------| (100)
+|        |            +--------------------------------Stenocranus_minutus
++--------| (100)
+         |  +-----Neophilaenus_lineatus
+         +--| (95)
+            +----Philaenus_spumarius
+
+
+Consensus tree in newick format: 
+
+(Aphrophora_alni:0.4935900843,(Aphrophora_pectoralis:0.3305258301,Aphrophora_salicina:0.2731455587)99:0.7132621299,((((((Athysanus_argentarius:4.0986707347,Limotettix_striola:4.1328593196)53:0.4612425703,(Cicadula_quadrinotata:2.8396867274,(Diplocolenus_abdominalis:0.9386371225,Psammotettix_confinis:2.1516030291)100:3.2796284190)60:0.5856421910)99:2.0919205887,Megophthalmus_scanicus:4.2621741199)66:1.1107031949,((Cicadella_viridis:4.9488207578,(Forcipata_citrinella:4.6867606548,Zyginidia_pullula:2.4812164947)100:0.3534674024)82:1.4876939676,Stictocephala_bisonia:6.8797136567)36:0.0733416837)100:2.0334571743,Stenocranus_minutus:9.9999987305)100:3.9749676719,(Neophilaenus_lineatus:1.8797642869,Philaenus_spumarius:1.7961444689)95:0.8934278207)100:2.8971841793);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t COI_16sp_v2_superfam.treefile -p COI_16sp_v2_superfam.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s COI_16sp_v2_species.aln --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s COI_16sp_v2_species.aln --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 14 16:42:35 2026
+Total CPU time used: 901.090855 seconds (0h:15m:1s)
+Total wall-clock time used: 347.174477 seconds (0h:5m:47s)
+

@@ -1,0 +1,632 @@
+MCMC Convergennce statistics
+
+
+./models/models_thin_1_samples_5_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9181  
+1st Qu.:1.2741  
+Median :1.7722  
+Mean   :1.9187  
+3rd Qu.:2.6184  
+Max.   :3.1850  
+
+gamma
+
+Min.   :1.021  
+1st Qu.:1.054  
+Median :1.087  
+Mean   :1.087  
+3rd Qu.:1.120  
+Max.   :1.153  
+
+omega
+
+
+sample.id
+
+Min.   :0.9414  
+1st Qu.:1.1612  
+Median :1.4449  
+Mean   :1.7135  
+3rd Qu.:2.0991  
+Max.   :8.4104  
+
+population
+
+Min.   :1.015  
+1st Qu.:1.186  
+Median :1.633  
+Mean   :1.885  
+3rd Qu.:2.233  
+Max.   :3.918  
+
+haplotype
+
+Min.   :0.9941  
+1st Qu.:1.1111  
+Median :1.1585  
+Mean   :1.1997  
+3rd Qu.:1.2876  
+Max.   :1.6765  
+
+m.abu
+
+
+beta
+
+Min.   :0.9534  
+1st Qu.:1.2075  
+Median :1.3091  
+Mean   :1.4401  
+3rd Qu.:1.6006  
+Max.   :3.2323  
+
+gamma
+
+Min.   :1.165  
+1st Qu.:1.175  
+Median :1.186  
+Mean   :1.186  
+3rd Qu.:1.196  
+Max.   :1.207  
+
+omega
+
+
+sample.id
+
+Min.   :0.9998  
+1st Qu.:1.2523  
+Median :1.4628  
+Mean   :1.7031  
+3rd Qu.:1.9650  
+Max.   :3.6455  
+
+population
+
+Min.   :0.9979  
+1st Qu.:1.1577  
+Median :1.3140  
+Mean   :1.5676  
+3rd Qu.:1.6237  
+Max.   :9.7369  
+
+haplotype
+
+Min.   :0.967  
+1st Qu.:1.152  
+Median :1.203  
+Mean   :1.344  
+3rd Qu.:1.399  
+Max.   :8.247  
+
+./models/models_thin_1_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :1.004  
+1st Qu.:1.025  
+Median :1.033  
+Mean   :1.072  
+3rd Qu.:1.068  
+Max.   :1.350  
+
+gamma
+
+Min.   :0.9994  
+1st Qu.:1.0243  
+Median :1.0492  
+Mean   :1.0492  
+3rd Qu.:1.0740  
+Max.   :1.0989  
+
+omega
+
+
+sample.id
+
+Min.   :1.003  
+1st Qu.:1.023  
+Median :1.042  
+Mean   :1.060  
+3rd Qu.:1.083  
+Max.   :1.200  
+
+population
+
+Min.   :1.004  
+1st Qu.:1.047  
+Median :1.078  
+Mean   :1.124  
+3rd Qu.:1.112  
+Max.   :1.557  
+
+haplotype
+
+Min.   :1.001  
+1st Qu.:1.017  
+Median :1.028  
+Mean   :1.039  
+3rd Qu.:1.047  
+Max.   :1.185  
+
+m.abu
+
+
+beta
+
+Min.   :1.004  
+1st Qu.:1.009  
+Median :1.024  
+Mean   :1.098  
+3rd Qu.:1.060  
+Max.   :1.822  
+
+gamma
+
+Min.   :1.045  
+1st Qu.:1.047  
+Median :1.048  
+Mean   :1.048  
+3rd Qu.:1.049  
+Max.   :1.051  
+
+omega
+
+
+sample.id
+
+Min.   :1.001  
+1st Qu.:1.014  
+Median :1.027  
+Mean   :1.035  
+3rd Qu.:1.048  
+Max.   :1.256  
+
+population
+
+Min.   :1.004  
+1st Qu.:1.030  
+Median :1.051  
+Mean   :1.100  
+3rd Qu.:1.107  
+Max.   :1.442  
+
+haplotype
+
+Min.   :1.003  
+1st Qu.:1.010  
+Median :1.023  
+Mean   :1.033  
+3rd Qu.:1.039  
+Max.   :1.204  
+
+./models/models_thin_10_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9987  
+1st Qu.:1.0044  
+Median :1.0139  
+Mean   :1.0252  
+3rd Qu.:1.0234  
+Max.   :1.1941  
+
+gamma
+
+Min.   :1.003  
+1st Qu.:1.003  
+Median :1.004  
+Mean   :1.004  
+3rd Qu.:1.004  
+Max.   :1.005  
+
+omega
+
+
+sample.id
+
+Min.   :1.005  
+1st Qu.:1.021  
+Median :1.032  
+Mean   :1.056  
+3rd Qu.:1.076  
+Max.   :1.297  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.012  
+Median :1.023  
+Mean   :1.027  
+3rd Qu.:1.036  
+Max.   :1.155  
+
+haplotype
+
+Min.   :1.001  
+1st Qu.:1.006  
+Median :1.011  
+Mean   :1.019  
+3rd Qu.:1.027  
+Max.   :1.117  
+
+m.abu
+
+
+beta
+
+Min.   :1.000  
+1st Qu.:1.005  
+Median :1.012  
+Mean   :1.022  
+3rd Qu.:1.017  
+Max.   :1.099  
+
+gamma
+
+Min.   :1.017  
+1st Qu.:1.018  
+Median :1.020  
+Mean   :1.020  
+3rd Qu.:1.021  
+Max.   :1.023  
+
+omega
+
+
+sample.id
+
+Min.   :0.9982  
+1st Qu.:1.0029  
+Median :1.0073  
+Mean   :1.0121  
+3rd Qu.:1.0162  
+Max.   :1.1110  
+
+population
+
+Min.   :0.9997  
+1st Qu.:1.0150  
+Median :1.0411  
+Mean   :1.0429  
+3rd Qu.:1.0667  
+Max.   :1.1295  
+
+haplotype
+
+Min.   :1.005  
+1st Qu.:1.010  
+Median :1.019  
+Mean   :1.029  
+3rd Qu.:1.033  
+Max.   :1.257  
+
+./models/models_thin_100_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9987  
+1st Qu.:1.0000  
+Median :1.0037  
+Mean   :1.0083  
+3rd Qu.:1.0094  
+Max.   :1.0639  
+
+gamma
+
+Min.   :1.000  
+1st Qu.:1.002  
+Median :1.003  
+Mean   :1.003  
+3rd Qu.:1.005  
+Max.   :1.006  
+
+omega
+
+
+sample.id
+
+Min.   :0.9993  
+1st Qu.:1.0072  
+Median :1.0158  
+Mean   :1.0245  
+3rd Qu.:1.0296  
+Max.   :1.2445  
+
+population
+
+Min.   :0.9984  
+1st Qu.:1.0026  
+Median :1.0057  
+Mean   :1.0073  
+3rd Qu.:1.0092  
+Max.   :1.0519  
+
+haplotype
+
+Min.   :1.001  
+1st Qu.:1.010  
+Median :1.016  
+Mean   :1.030  
+3rd Qu.:1.030  
+Max.   :1.211  
+
+m.abu
+
+
+beta
+
+Min.   :0.9993  
+1st Qu.:0.9999  
+Median :1.0015  
+Mean   :1.0028  
+3rd Qu.:1.0041  
+Max.   :1.0122  
+
+gamma
+
+Min.   :1.002  
+1st Qu.:1.003  
+Median :1.004  
+Mean   :1.004  
+3rd Qu.:1.004  
+Max.   :1.005  
+
+omega
+
+
+sample.id
+
+Min.   :0.999  
+1st Qu.:1.002  
+Median :1.005  
+Mean   :1.009  
+3rd Qu.:1.010  
+Max.   :1.079  
+
+population
+
+Min.   :0.9991  
+1st Qu.:1.0070  
+Median :1.0138  
+Mean   :1.0160  
+3rd Qu.:1.0212  
+Max.   :1.0588  
+
+haplotype
+
+Min.   :0.9999  
+1st Qu.:1.0090  
+Median :1.0181  
+Mean   :1.0232  
+3rd Qu.:1.0282  
+Max.   :1.1185  
+
+./models/models_thin_1000_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9983  
+1st Qu.:1.0001  
+Median :1.0012  
+Mean   :1.0024  
+3rd Qu.:1.0041  
+Max.   :1.0100  
+
+gamma
+
+Min.   :0.9999  
+1st Qu.:1.0002  
+Median :1.0006  
+Mean   :1.0006  
+3rd Qu.:1.0009  
+Max.   :1.0012  
+
+omega
+
+
+sample.id
+
+Min.   :0.9986  
+1st Qu.:1.0082  
+Median :1.0150  
+Mean   :1.0266  
+3rd Qu.:1.0370  
+Max.   :1.1673  
+
+population
+
+Min.   :0.9976  
+1st Qu.:1.0005  
+Median :1.0051  
+Mean   :1.0129  
+3rd Qu.:1.0084  
+Max.   :1.2531  
+
+haplotype
+
+Min.   :0.999  
+1st Qu.:1.007  
+Median :1.015  
+Mean   :1.035  
+3rd Qu.:1.035  
+Max.   :1.274  
+
+m.abu
+
+
+beta
+
+Min.   :0.9977  
+1st Qu.:0.9997  
+Median :1.0012  
+Mean   :1.0018  
+3rd Qu.:1.0029  
+Max.   :1.0082  
+
+gamma
+
+Min.   :1.001  
+1st Qu.:1.004  
+Median :1.006  
+Mean   :1.006  
+3rd Qu.:1.008  
+Max.   :1.010  
+
+omega
+
+
+sample.id
+
+Min.   :0.9977  
+1st Qu.:1.0005  
+Median :1.0031  
+Mean   :1.0058  
+3rd Qu.:1.0066  
+Max.   :1.1112  
+
+population
+
+Min.   :0.999  
+1st Qu.:1.005  
+Median :1.008  
+Mean   :1.015  
+3rd Qu.:1.020  
+Max.   :1.112  
+
+haplotype
+
+Min.   :0.9996  
+1st Qu.:1.0101  
+Median :1.0183  
+Mean   :1.0261  
+3rd Qu.:1.0397  
+Max.   :1.0935  
+
+./models/models_thin_10000_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9992  
+1st Qu.:1.0012  
+Median :1.0030  
+Mean   :1.0050  
+3rd Qu.:1.0056  
+Max.   :1.0218  
+
+gamma
+
+Min.   :1.001  
+1st Qu.:1.002  
+Median :1.002  
+Mean   :1.002  
+3rd Qu.:1.003  
+Max.   :1.003  
+
+omega
+
+
+sample.id
+
+Min.   :1.000  
+1st Qu.:1.011  
+Median :1.017  
+Mean   :1.034  
+3rd Qu.:1.032  
+Max.   :1.200  
+
+population
+
+Min.   :0.9986  
+1st Qu.:1.0022  
+Median :1.0053  
+Mean   :1.0089  
+3rd Qu.:1.0129  
+Max.   :1.0627  
+
+haplotype
+
+Min.   :1.002  
+1st Qu.:1.014  
+Median :1.031  
+Mean   :1.050  
+3rd Qu.:1.055  
+Max.   :1.285  
+
+m.abu
+
+
+beta
+
+Min.   :0.9982  
+1st Qu.:1.0013  
+Median :1.0036  
+Mean   :1.0043  
+3rd Qu.:1.0068  
+Max.   :1.0150  
+
+gamma
+
+Min.   :1.003  
+1st Qu.:1.003  
+Median :1.003  
+Mean   :1.003  
+3rd Qu.:1.003  
+Max.   :1.003  
+
+omega
+
+
+sample.id
+
+Min.   :0.9985  
+1st Qu.:1.0016  
+Median :1.0025  
+Mean   :1.0038  
+3rd Qu.:1.0040  
+Max.   :1.0472  
+
+population
+
+Min.   :0.9981  
+1st Qu.:1.0029  
+Median :1.0082  
+Mean   :1.0106  
+3rd Qu.:1.0132  
+Max.   :1.0725  
+
+haplotype
+
+Min.   :1.003  
+1st Qu.:1.008  
+Median :1.015  
+Mean   :1.027  
+3rd Qu.:1.044  
+Max.   :1.176  

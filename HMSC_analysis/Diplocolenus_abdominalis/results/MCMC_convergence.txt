@@ -1,0 +1,848 @@
+MCMC Convergennce statistics
+
+
+./models/models_thin_1_samples_5_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9261  
+1st Qu.:1.2953  
+Median :1.6800  
+Mean   :1.9123  
+3rd Qu.:2.2995  
+Max.   :4.5670  
+
+gamma
+
+Min.   :1.423  
+1st Qu.:1.620  
+Median :1.817  
+Mean   :1.817  
+3rd Qu.:2.014  
+Max.   :2.210  
+
+omega
+
+
+sample.id
+
+Min.   :0.9933  
+1st Qu.:1.1153  
+Median :1.2609  
+Mean   :1.3751  
+3rd Qu.:1.4381  
+Max.   :2.4702  
+
+population
+
+Min.   :0.9957  
+1st Qu.:1.0845  
+Median :1.1367  
+Mean   :1.2918  
+3rd Qu.:1.3277  
+Max.   :3.3915  
+
+region
+
+Min.   :0.9577  
+1st Qu.:1.1146  
+Median :1.2138  
+Mean   :1.2915  
+3rd Qu.:1.4155  
+Max.   :2.1823  
+
+haplotype
+
+Min.   :0.9722  
+1st Qu.:1.0738  
+Median :1.1555  
+Mean   :1.2070  
+3rd Qu.:1.3251  
+Max.   :1.7377  
+
+parasitoid_present
+
+Min.   :0.9616  
+1st Qu.:1.0510  
+Median :1.1558  
+Mean   :1.1926  
+3rd Qu.:1.2719  
+Max.   :1.7416  
+
+m.abu
+
+
+beta
+
+Min.   :0.9291  
+1st Qu.:1.2470  
+Median :1.7643  
+Mean   :1.7869  
+3rd Qu.:2.2066  
+Max.   :2.6347  
+
+gamma
+
+Min.   :1.332  
+1st Qu.:1.352  
+Median :1.372  
+Mean   :1.372  
+3rd Qu.:1.391  
+Max.   :1.411  
+
+omega
+
+
+sample.id
+
+Min.   :0.983  
+1st Qu.:1.107  
+Median :1.294  
+Mean   :1.647  
+3rd Qu.:1.739  
+Max.   :4.106  
+
+population
+
+Min.   :0.9795  
+1st Qu.:1.1026  
+Median :1.1959  
+Mean   :1.3578  
+3rd Qu.:1.3298  
+Max.   :3.3340  
+
+region
+
+Min.   :1.004  
+1st Qu.:1.138  
+Median :1.287  
+Mean   :1.290  
+3rd Qu.:1.390  
+Max.   :1.668  
+
+haplotype
+
+Min.   :1.027  
+1st Qu.:1.159  
+Median :1.286  
+Mean   :1.494  
+3rd Qu.:1.574  
+Max.   :3.913  
+
+parasitoid_present
+
+Min.   :0.9345  
+1st Qu.:1.1017  
+Median :1.1518  
+Mean   :1.2262  
+3rd Qu.:1.3106  
+Max.   :2.0528  
+
+./models/models_thin_1_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :1.018  
+1st Qu.:1.057  
+Median :1.239  
+Mean   :1.304  
+3rd Qu.:1.437  
+Max.   :1.880  
+
+gamma
+
+Min.   :1.026  
+1st Qu.:1.067  
+Median :1.109  
+Mean   :1.109  
+3rd Qu.:1.150  
+Max.   :1.191  
+
+omega
+
+
+sample.id
+
+Min.   :1.008  
+1st Qu.:1.043  
+Median :1.060  
+Mean   :1.081  
+3rd Qu.:1.095  
+Max.   :1.389  
+
+population
+
+Min.   :1.009  
+1st Qu.:1.040  
+Median :1.074  
+Mean   :1.097  
+3rd Qu.:1.118  
+Max.   :1.657  
+
+region
+
+Min.   :1.005  
+1st Qu.:1.020  
+Median :1.040  
+Mean   :1.083  
+3rd Qu.:1.124  
+Max.   :1.476  
+
+haplotype
+
+Min.   :1.005  
+1st Qu.:1.024  
+Median :1.038  
+Mean   :1.048  
+3rd Qu.:1.052  
+Max.   :1.176  
+
+parasitoid_present
+
+Min.   :1.002  
+1st Qu.:1.027  
+Median :1.043  
+Mean   :1.061  
+3rd Qu.:1.079  
+Max.   :1.269  
+
+m.abu
+
+
+beta
+
+Min.   :1.006  
+1st Qu.:1.012  
+Median :1.024  
+Mean   :1.087  
+3rd Qu.:1.079  
+Max.   :1.519  
+
+gamma
+
+Min.   :1.011  
+1st Qu.:1.052  
+Median :1.093  
+Mean   :1.093  
+3rd Qu.:1.134  
+Max.   :1.175  
+
+omega
+
+
+sample.id
+
+Min.   :1.005  
+1st Qu.:1.033  
+Median :1.059  
+Mean   :1.106  
+3rd Qu.:1.134  
+Max.   :1.695  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.023  
+Median :1.034  
+Mean   :1.075  
+3rd Qu.:1.123  
+Max.   :1.327  
+
+region
+
+Min.   :1.009  
+1st Qu.:1.023  
+Median :1.039  
+Mean   :1.062  
+3rd Qu.:1.084  
+Max.   :1.235  
+
+haplotype
+
+Min.   :1.007  
+1st Qu.:1.019  
+Median :1.045  
+Mean   :1.062  
+3rd Qu.:1.079  
+Max.   :1.258  
+
+parasitoid_present
+
+Min.   :1.001  
+1st Qu.:1.018  
+Median :1.030  
+Mean   :1.044  
+3rd Qu.:1.053  
+Max.   :1.211  
+
+./models/models_thin_10_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :1.004  
+1st Qu.:1.014  
+Median :1.023  
+Mean   :1.062  
+3rd Qu.:1.058  
+Max.   :1.567  
+
+gamma
+
+Min.   :1.017  
+1st Qu.:1.017  
+Median :1.018  
+Mean   :1.018  
+3rd Qu.:1.018  
+Max.   :1.018  
+
+omega
+
+
+sample.id
+
+Min.   :1.002  
+1st Qu.:1.012  
+Median :1.019  
+Mean   :1.031  
+3rd Qu.:1.038  
+Max.   :1.169  
+
+population
+
+Min.   :1.000  
+1st Qu.:1.010  
+Median :1.027  
+Mean   :1.036  
+3rd Qu.:1.048  
+Max.   :1.325  
+
+region
+
+Min.   :1.002  
+1st Qu.:1.012  
+Median :1.022  
+Mean   :1.043  
+3rd Qu.:1.040  
+Max.   :1.208  
+
+haplotype
+
+Min.   :1.004  
+1st Qu.:1.011  
+Median :1.023  
+Mean   :1.036  
+3rd Qu.:1.042  
+Max.   :1.246  
+
+parasitoid_present
+
+Min.   :0.9996  
+1st Qu.:1.0096  
+Median :1.0211  
+Mean   :1.0414  
+3rd Qu.:1.0643  
+Max.   :1.2405  
+
+m.abu
+
+
+beta
+
+Min.   :0.9986  
+1st Qu.:1.0035  
+Median :1.0063  
+Mean   :1.0118  
+3rd Qu.:1.0179  
+Max.   :1.0486  
+
+gamma
+
+Min.   :1.002  
+1st Qu.:1.005  
+Median :1.008  
+Mean   :1.008  
+3rd Qu.:1.011  
+Max.   :1.014  
+
+omega
+
+
+sample.id
+
+Min.   :0.9997  
+1st Qu.:1.0273  
+Median :1.0463  
+Mean   :1.0716  
+3rd Qu.:1.0652  
+Max.   :1.7113  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.015  
+Median :1.037  
+Mean   :1.060  
+3rd Qu.:1.085  
+Max.   :1.294  
+
+region
+
+Min.   :1.001  
+1st Qu.:1.016  
+Median :1.033  
+Mean   :1.044  
+3rd Qu.:1.057  
+Max.   :1.246  
+
+haplotype
+
+Min.   :0.9994  
+1st Qu.:1.0080  
+Median :1.0164  
+Mean   :1.0295  
+3rd Qu.:1.0319  
+Max.   :1.2639  
+
+parasitoid_present
+
+Min.   :1.001  
+1st Qu.:1.012  
+Median :1.024  
+Mean   :1.038  
+3rd Qu.:1.043  
+Max.   :1.207  
+
+./models/models_thin_100_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9984  
+1st Qu.:1.0020  
+Median :1.0090  
+Mean   :1.0194  
+3rd Qu.:1.0290  
+Max.   :1.0841  
+
+gamma
+
+Min.   :1.004  
+1st Qu.:1.006  
+Median :1.009  
+Mean   :1.009  
+3rd Qu.:1.011  
+Max.   :1.014  
+
+omega
+
+
+sample.id
+
+Min.   :0.9996  
+1st Qu.:1.0098  
+Median :1.0165  
+Mean   :1.0291  
+3rd Qu.:1.0377  
+Max.   :1.1340  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.013  
+Median :1.020  
+Mean   :1.033  
+3rd Qu.:1.044  
+Max.   :1.188  
+
+region
+
+Min.   :1.001  
+1st Qu.:1.013  
+Median :1.025  
+Mean   :1.052  
+3rd Qu.:1.063  
+Max.   :1.239  
+
+haplotype
+
+Min.   :1.004  
+1st Qu.:1.015  
+Median :1.031  
+Mean   :1.042  
+3rd Qu.:1.056  
+Max.   :1.259  
+
+parasitoid_present
+
+Min.   :0.9992  
+1st Qu.:1.0071  
+Median :1.0173  
+Mean   :1.0328  
+3rd Qu.:1.0366  
+Max.   :1.2603  
+
+m.abu
+
+
+beta
+
+Min.   :0.9991  
+1st Qu.:1.0002  
+Median :1.0029  
+Mean   :1.0033  
+3rd Qu.:1.0051  
+Max.   :1.0113  
+
+gamma
+
+Min.   :1.003  
+1st Qu.:1.004  
+Median :1.004  
+Mean   :1.004  
+3rd Qu.:1.004  
+Max.   :1.004  
+
+omega
+
+
+sample.id
+
+Min.   :1.002  
+1st Qu.:1.015  
+Median :1.028  
+Mean   :1.040  
+3rd Qu.:1.046  
+Max.   :1.188  
+
+population
+
+Min.   :0.999  
+1st Qu.:1.007  
+Median :1.018  
+Mean   :1.042  
+3rd Qu.:1.058  
+Max.   :1.283  
+
+region
+
+Min.   :1.000  
+1st Qu.:1.009  
+Median :1.017  
+Mean   :1.025  
+3rd Qu.:1.039  
+Max.   :1.095  
+
+haplotype
+
+Min.   :0.9991  
+1st Qu.:1.0050  
+Median :1.0116  
+Mean   :1.0158  
+3rd Qu.:1.0208  
+Max.   :1.1519  
+
+parasitoid_present
+
+Min.   :1.001  
+1st Qu.:1.009  
+Median :1.018  
+Mean   :1.029  
+3rd Qu.:1.034  
+Max.   :1.174  
+
+./models/models_thin_1000_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9989  
+1st Qu.:1.0018  
+Median :1.0037  
+Mean   :1.0073  
+3rd Qu.:1.0120  
+Max.   :1.0242  
+
+gamma
+
+Min.   :0.999  
+1st Qu.:1.000  
+Median :1.001  
+Mean   :1.001  
+3rd Qu.:1.002  
+Max.   :1.003  
+
+omega
+
+
+sample.id
+
+Min.   :1.000  
+1st Qu.:1.010  
+Median :1.018  
+Mean   :1.024  
+3rd Qu.:1.027  
+Max.   :1.113  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.009  
+Median :1.018  
+Mean   :1.028  
+3rd Qu.:1.032  
+Max.   :1.237  
+
+region
+
+Min.   :1.001  
+1st Qu.:1.012  
+Median :1.034  
+Mean   :1.053  
+3rd Qu.:1.089  
+Max.   :1.290  
+
+haplotype
+
+Min.   :1.002  
+1st Qu.:1.008  
+Median :1.020  
+Mean   :1.028  
+3rd Qu.:1.036  
+Max.   :1.155  
+
+parasitoid_present
+
+Min.   :0.9992  
+1st Qu.:1.0098  
+Median :1.0208  
+Mean   :1.0370  
+3rd Qu.:1.0510  
+Max.   :1.2516  
+
+m.abu
+
+
+beta
+
+Min.   :0.9987  
+1st Qu.:1.0000  
+Median :1.0016  
+Mean   :1.0020  
+3rd Qu.:1.0031  
+Max.   :1.0079  
+
+gamma
+
+Min.   :1.000  
+1st Qu.:1.001  
+Median :1.002  
+Mean   :1.002  
+3rd Qu.:1.002  
+Max.   :1.003  
+
+omega
+
+
+sample.id
+
+Min.   :0.9984  
+1st Qu.:1.0014  
+Median :1.0058  
+Mean   :1.0129  
+3rd Qu.:1.0136  
+Max.   :1.0942  
+
+population
+
+Min.   :1.000  
+1st Qu.:1.009  
+Median :1.018  
+Mean   :1.031  
+3rd Qu.:1.041  
+Max.   :1.235  
+
+region
+
+Min.   :0.9988  
+1st Qu.:1.0066  
+Median :1.0196  
+Mean   :1.0392  
+3rd Qu.:1.0513  
+Max.   :1.2279  
+
+haplotype
+
+Min.   :0.9994  
+1st Qu.:1.0038  
+Median :1.0086  
+Mean   :1.0186  
+3rd Qu.:1.0192  
+Max.   :1.1946  
+
+parasitoid_present
+
+Min.   :1.001  
+1st Qu.:1.012  
+Median :1.024  
+Mean   :1.041  
+3rd Qu.:1.042  
+Max.   :1.262  
+
+./models/models_thin_10000_samples_250_chains_4.Rdata
+
+
+m.pa
+
+
+beta
+
+Min.   :0.9984  
+1st Qu.:1.0001  
+Median :1.0032  
+Mean   :1.0037  
+3rd Qu.:1.0073  
+Max.   :1.0126  
+
+gamma
+
+Min.   :0.9995  
+1st Qu.:1.0001  
+Median :1.0006  
+Mean   :1.0006  
+3rd Qu.:1.0012  
+Max.   :1.0018  
+
+omega
+
+
+sample.id
+
+Min.   :1.001  
+1st Qu.:1.013  
+Median :1.022  
+Mean   :1.038  
+3rd Qu.:1.047  
+Max.   :1.162  
+
+population
+
+Min.   :1.001  
+1st Qu.:1.007  
+Median :1.015  
+Mean   :1.027  
+3rd Qu.:1.030  
+Max.   :1.207  
+
+region
+
+Min.   :0.9991  
+1st Qu.:1.0125  
+Median :1.0197  
+Mean   :1.0333  
+3rd Qu.:1.0390  
+Max.   :1.1598  
+
+haplotype
+
+Min.   :1.003  
+1st Qu.:1.009  
+Median :1.015  
+Mean   :1.024  
+3rd Qu.:1.026  
+Max.   :1.148  
+
+parasitoid_present
+
+Min.   :1.000  
+1st Qu.:1.007  
+Median :1.015  
+Mean   :1.027  
+3rd Qu.:1.025  
+Max.   :1.280  
+
+m.abu
+
+
+beta
+
+Min.   :1.000  
+1st Qu.:1.001  
+Median :1.002  
+Mean   :1.003  
+3rd Qu.:1.005  
+Max.   :1.010  
+
+gamma
+
+Min.   :1.001  
+1st Qu.:1.001  
+Median :1.001  
+Mean   :1.001  
+3rd Qu.:1.002  
+Max.   :1.002  
+
+omega
+
+
+sample.id
+
+Min.   :0.9991  
+1st Qu.:1.0027  
+Median :1.0085  
+Mean   :1.0118  
+3rd Qu.:1.0144  
+Max.   :1.0605  
+
+population
+
+Min.   :1.000  
+1st Qu.:1.008  
+Median :1.024  
+Mean   :1.040  
+3rd Qu.:1.041  
+Max.   :1.274  
+
+region
+
+Min.   :1.000  
+1st Qu.:1.007  
+Median :1.016  
+Mean   :1.039  
+3rd Qu.:1.035  
+Max.   :1.286  
+
+haplotype
+
+Min.   :0.9999  
+1st Qu.:1.0072  
+Median :1.0154  
+Mean   :1.0261  
+3rd Qu.:1.0258  
+Max.   :1.2360  
+
+parasitoid_present
+
+Min.   :1.002  
+1st Qu.:1.010  
+Median :1.019  
+Mean   :1.024  
+3rd Qu.:1.031  
+Max.   :1.089  

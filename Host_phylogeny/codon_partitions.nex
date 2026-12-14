@@ -1,0 +1,6 @@
+#nexus
+begin sets;
+  charset cp1 = 1-1533\3;
+  charset cp2 = 2-1533\3;
+  charset cp3 = 3-1533\3;
+end;
