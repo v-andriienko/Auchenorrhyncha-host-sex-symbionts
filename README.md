@@ -1,11 +1,11 @@
 # Host sex shapes true hoppers' symbiont abundance but rarely occurrence
 
-Scripts, data and supplementary materials for the manuscript *"Host sex shapes true hoppers' symbiont abundance but rarely occurrence"*.
+Scripts, data and supplementary materials for the manuscript "Host sex shapes true hoppers' symbiont abundance but rarely occurrence".
 
 ## Data and links
 
 - **Supplementary materials (Figshare):** [10.6084/m9.figshare.c.8904538](https://doi.org/10.6084/m9.figshare.c.8904538)
-- **Raw amplicon reads (NCBI SRA):** BioProject [PRJNA1547332](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1547332). Additional BioProjects are listed in the manuscript.
+- **Raw amplicon reads:** BioProject [PRJNA1547332](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1547332). Additional BioProjects are listed in the manuscript.
 - **Bioinformatic processing:** raw reads were processed with the workflow and scripts of Nowak et al. 2025 ([KarolHub/Phorid-Microbiota](https://github.com/KarolHub/Phorid-Microbiota)).
 
 ## Repository contents
@@ -37,12 +37,12 @@ Scripts, data and supplementary materials for the manuscript *"Host sex shapes t
 | `Table_S8_Symbiont_abundance_by_sex.xlsx` | Table S8. Absolute abundance of symbionts in females and males |
 | `Table_S9_HMSC_models.xlsx` | Table S9. HMSC models: specification, convergence and variance partitioning |
 | `Table_S10_HMSC_results.xlsx` | Table S10. HMSC results per bacterial OTU: sex effects, model fit and variance partitioning |
-| `File_S1_16SV4_zOTU_reads.zip` | File S1 (Excel, zipped). 16S rRNA V4 zOTU read counts per insect (decontaminated) |
-| `File_S2_16SV4_zOTU_absolute_abundance.zip` | File S2 (Excel, zipped). 16S rRNA V4 zOTU absolute abundance per insect |
-| `File_S3_16SV1V2_zOTU_reads.zip` | File S3 (Excel, zipped). 16S rRNA V1-V2 zOTU read counts per insect (decontaminated) |
-| `File_S4_ITS1_zOTU_reads.zip` | File S4 (Excel, zipped). Fungal ITS1 zOTU read counts per insect (decontaminated) |
-| `File_S5_ITS2_zOTU_reads.zip` | File S5 (Excel, zipped). Fungal ITS2 zOTU read counts per insect (decontaminated) |
-| `File_S6_nuSSU_V7V8_zOTU_reads.zip` | File S6 (Excel, zipped). Nuclear SSU V7-V8 zOTU read counts per insect (decontaminated) |
+| `File_S1_16SV4_zOTU_reads.zip` | File S1. 16S rRNA V4 zOTU read counts per insect (decontaminated) |
+| `File_S2_16SV4_zOTU_absolute_abundance.zip` | File S2. 16S rRNA V4 zOTU absolute abundance per insect |
+| `File_S3_16SV1V2_zOTU_reads.zip` | File S3. 16S rRNA V1-V2 zOTU read counts per insect (decontaminated) |
+| `File_S4_ITS1_zOTU_reads.zip` | File S4. Fungal ITS1 zOTU read counts per insect (decontaminated) |
+| `File_S5_ITS2_zOTU_reads.zip` | File S5. Fungal ITS2 zOTU read counts per insect (decontaminated) |
+| `File_S6_nuSSU_V7V8_zOTU_reads.zip` | File S6. Nuclear SSU V7-V8 zOTU read counts per insect |
 
 ## HMSC_analysis
 
@@ -59,8 +59,6 @@ One folder per host species, each with the same structure:
 | `data/` | Input table for the host species |
 | `results/` | Full output: Beta and Omega estimates, variance partitioning, MCMC convergence and model fit |
 
-Fitted model objects are not included because of their size. They can be regenerated with `S2_fit_models.R`.
-
 ## Host_phylogeny
 
 | File | Description |
@@ -72,9 +70,3 @@ Fitted model objects are not included because of their size. They can be regener
 | `COI_16sp_v2_superfam.treefile` | Maximum-likelihood tree with SH-aLRT/UFBoot support |
 | `COI_16sp_v2_superfam_rooted.treefile` | The same tree rooted on *Stenocranus minutus* (used in Fig. 2) |
 | `COI_16sp_v2_superfam.iqtree`, `.log` | IQ-TREE 3 report and log |
-
-IQ-TREE command:
-
-```
-iqtree3 -s COI_16sp_v2_species.aln -p codon_partitions.nex -m MFP+MERGE -g constraint_superfam_typhloc.nwk -B 1000 -alrt 1000 -T AUTO --prefix COI_16sp_v2_superfam
-```
